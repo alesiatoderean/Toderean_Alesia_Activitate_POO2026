@@ -88,7 +88,7 @@
 //
 //};
 //void main()
-//{
+////{
 //	Telefon t;
 //
 //	cout << t.model;
