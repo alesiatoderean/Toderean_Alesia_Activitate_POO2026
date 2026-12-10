@@ -1,0 +1,7 @@
+1000
+Carte def
+Ion Creanga
+100
+200
+3
+50 100 50 
